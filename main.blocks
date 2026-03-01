@@ -1,0 +1,223 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="m8Bi]dzD(tl|i_.?qQgi">mySprite2</variable><variable id="_S7LYPHqp~aPLmQ4r*zQ">myEnemy</variable><variable id="jk-e[opK`6e_RvAuSvY`">mySprite3</variable><variable id="8799AD{_tf(dc]Xt(bm|">mySprite</variable><variable id="$6wvH_2b5@%7fam/!-}h">mySprite4</variable><variable id="eXo2[S:/~kuD*pytz0W-">mySprite5</variable><variable type="KIND_SpriteKind" id="]4$^L_n3.Rc2Qvt|BE]%">Player</variable><variable type="KIND_SpriteKind" id="JrU$]K!Y_@t*J5w#$}%z">Projectile</variable><variable type="KIND_SpriteKind" id="wp%*e5drLsaXC1:kspL2">Food</variable><variable type="KIND_SpriteKind" id="-_fz)D]NO(,txDwVenD,">Enemy</variable></variables><block type="pxt-on-start" id="qHKHahTBN,iqB@W%AJY#" x="0" y="0"><statement name="HANDLER"><block type="gamecountdown" id="89ZKX,x!y^L!V+xL66[*"><value name="duration"><shadow type="math_number" id="`9hEs6yGpsND+Qlvhc|6"><field name="NUM">90</field></shadow></value><next><block type="variables_set" id="sva#F,b:}`2,rd1jAM2g"><field name="VAR" id="8799AD{_tf(dc]Xt(bm|">mySprite</field><value name="VALUE"><shadow type="math_number" id="wP1zP4]/Y]y*HtX^()xC"><field name="NUM">0</field></shadow><block type="spritescreate" id="~-aIU0ne9J_6:,noZaN/"><value name="img"><shadow type="screen_image_picker" id="8Jr*2-y3Q(t}TI$S^/=K"><field name="img">img`
+. . . . f f f f . . . . . 
+. . f f f f f f f f . . . 
+. f f f f f f c f f f . . 
+f f f f f f c c f f f c . 
+f f f c f f f f f f f c . 
+c c c f f f e e f f c c . 
+f f f f f e e f f c c f . 
+f f f b f e e f b f f f . 
+. f 4 1 f 4 4 f 1 4 f . . 
+. f e 4 4 4 4 4 4 e f . . 
+. f f f e e e e f f f . . 
+f e f b 7 7 7 7 b f e f . 
+e 4 f 7 7 7 7 7 7 f 4 e . 
+e e f 6 6 6 6 6 6 f e e . 
+. . . f f f f f f . . . . 
+. . . f f . . f f . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="[L:+RVBOoeddo@~bB*YE"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="game_control_sprite" id="Y|1*a!4?RxH?AASz@D4)"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="z!GKje(:h{0uQH7VzsCY"><field name="VAR" id="8799AD{_tf(dc]Xt(bm|">mySprite</field></block></value><value name="vx"><shadow type="spriteSpeedPicker" id="DrBNLVVD[TJ;5B)L.UWY"><field name="speed">100</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="kv2!6xskJ;+)+]6C{,VV"><field name="speed">100</field></shadow></value><next><block type="gamesetbackgroundimage" id="xZgNV%hjbW-],%5edgF@"><value name="img"><shadow type="background_image_picker" id="n#[*.OW-pDi`pQ:ir7])"><field name="img">img`
+bbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbb
+bbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbb
+bbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbb
+bbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbb
+bbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbb
+bbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbb
+bbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddddbbbbbbbbbbbbbb
+bbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbbbbbddddbdddddddbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbb
+bbbbbbbbbdddddddddddbbbbbbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbbbbbbbbbbddddbdddddddddbbbbbbbbbbbbdddddddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbb
+bbbbbbbdddddddddddddddbbbbbbbbbbbbbbbbbbdddddddddddbbbbbbbbbbbbbbbbbbbbbddddbbddddddddddddbbbbbbbbdddddddddddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbb
+ddddddddddddddbbddddddddbbbbbbbbbbbbbbbddddddddddddddbbbbbbbbbbbbbbbbbbdddddbbbbbbbdddddddddbbbbddddddbbddddddbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbb
+dddddddddddbbbbbbbddddddddbbbbbbbbbbbbdddddbbbddddddddddbbbbbbbbbbbbbbdddddbbbbbbbbbbddddddddddddddddbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbb
+dddddddddbbbbbbbbbbbddddddddbbbbbbbbbdddddbbbbbbbdddddddddddddbbbbbbbdddddbbbbbbbbbbbbbbddddddddddddbbbbbbbddddddbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbb
+ddbbbbbbbbbbbbbbbbbbbbddddddddbbbbbbdddddbbbbbbbbbbddddddddddddddbbbdddddbbbbbbbbbbbbbbbddddddddddbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbddddddddddddddddbbbbbbbbbbbbbbddddddddddddddddddbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbddddddddddddddddddddddddddbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbdddddddddddddbbbbbbbbbbbbbbbbbbbbbdddddddddddbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbdddddddddddddddddddddddbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbddddddddddddbbbbbbbbbbbbbbbbbbbbbbdddddddddddbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbddddddddddddddddddddbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbbbbbbbbddddddddddbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbb
+dddbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddddddddddbbbbbbbbbbbbbbbdddddddbddddddbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbb
+ddddddbbbbbbbbbdddddddddbbbbbbbbbbbbbbbbbbbbbbbbbdddddbdddddddddbbbbbbbbbbbbbbdddddddbbbddddddbbbbbbbbbddddddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbb
+dddddddbbbbbbdddddddddddddddddbbbbbbbbbbbbbbbbbbdddddbbbdddddddddddbbbbbbbbbbdddddddbbbbbdddddddddddddddddddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddddbbbbbbbbbbb
+bdddddddbbbbdddddddddddddddddddddddddbbbbbbbbdddddddbbbbbddddddddddddddbbdddddddddddbbbbbbbddddddddddddddddddddbbbbbbbbbbbbbbbbbbbbbbbbbbddddddddddddddddddddddb
+bbbbdddddddddddddbbbbbddddddddddddddddddddddddddddddbbbbddddddddddddddddddddddddddddbbbbbbbbddddddddddddddbdddddbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbdddddddddddddddd
+bbbbbddddddddddbbbbbbbdddbbbddddddddddddddddddddddbbbbdddddddbbbbddddddddddddddbdddbbbbbbbbbbbbbbbbbbbbdddbbdddddbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbddddddddddddd
+bbbbbbddddddddbbbbbbbbdddbbbbbbbbbbddddddddddddbbbbbbbdddddbbbbbbbbbbddddddbbbbbdddbbbbbbbbbbbbbbbbbbbbdddbbbdddddbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbdddd
+bbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbdddbbbbdddddbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbdd
+bbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbddddbbbbbdddddbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbddddbbbbbbdddddbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbdddbbbbbbbbddddddddbbbbbbbbdddddddbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbddddbbbbbbbbbddddddddddddddddddddbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbdddddddddddddddddddbdddbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbdddddddddddbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbddddddddddddddddddddbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbdddddddddddddddddddddddddddddddbbbbbbbbbbbbbbbbbbbdddddbbbdddddddddbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbdddddddddddddddddddddddddddddddbbbbbbbbbbbbbbbbbbbbdddddbbbbddddddddddbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbddddddddbbbbbbbdddddddddddddddddbbbbbbbbbbbbbbbbbbbbbdddddbbbbbddddddddddbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbdddddddddbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddddddbbbbbbbbbbbdddddddddbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddddddddddbbbbbbdddddddbdddbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbddddddddddddbbbbbbbbbb
+bbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbdddddddddddddddddddbbddddbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbdddddddddddddddddddddd
+bbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbdddddddddddddddbbbbddddbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbdddddbbdddddddddddddddd
+bbbbbbbbbbbbbdddddddddddbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbddddddddddbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbddddbbbbbbbdddddddddddd
+bbbbbbbbbbbbddddddddddddddddbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbdddddddddddddddddddddddddddddddddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbdddddbbbbbbbddddddddddddddddddddddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbdddddbbbbbbbbbbbbddddddddddddddddbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbb
+dddddddddddddbbbbbbbbbbdddbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbb
+ddddddddddddbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbdddddddddbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbb
+dddddddddddbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbdddddddddddbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbdddddddddbbbbbbbbbbbbbbbbbbdddddddbbbbbdddddddbbbddddddbbbbdddddddbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbbbbdddddddddddddbbbbbbbbbbbbbbbbddddddddddbbddddddddbbbbdddddddddddddddbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbdddddddddddddddbbbbbbbbbdddddddddddddddbbbbbbbbbbbbbbdddddddddddddddddddddbbbbbbdddddddddddddddbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbddddddddddddddbbbbbbddddddddddbbbbdddddbbbbbbbbbbdddddddddbbddddddddddddbbbbbbbbbddddddddddddddbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbdddbdddddddddddddddddddddddbbbbbbbbdddddddbbbbbdddddddddbbbbbbddddddbdddbbbbbbbbbbbbdddddbbddddbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbddddddddbbbbbbbbbbbbbbddddbbbbbbddddddddddddddddbbbbbbbbbbbddddddddddddddddddbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbddddbdddddbbbbbbbbbbbddddddbbbbbbdddddddddddddbbbbbbbbbbbbbbbddddddddddddddbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbddddbdddddddddddbbbdddddddbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddddbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbddddddddbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbddddbbbbddddddddddddddddddbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbddddddddbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbdddddbbbbbdddddddddddddddbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbddddddddddddbbbdddddd
+bbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbddddddddbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbdddddddddddddddbbddddddd
+bbbbbbbbbbbbbbbbbdddddbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbddddddddddddddddddddddddd
+bbbbbbbbbbbbbdddddddddbbbbbbbbbbdddbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbddddddbbbbbdddddddddddbbb
+bbbbbbbbbddddddddddddbbbbbbbbbbbdddbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbddddddddbbbbbbbbbbbbbdddddbbbbbbbbbdddddddbbbbb
+dddddddddddddddddddbbbbbbbbbbbbddddbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbddddddddddbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbb
+dddddddddddddddbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbdddddddbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbb
+dddddddddddbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbddddddbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbdddddddddbbbbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbdddddddbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbddddbdddddbbbbbbbbbbbbbbbbbddddddddddbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbddddddbbbbddddbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbddddbbbdddddbbbbbbbbbbbbbbbddddddddddddddbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbdddddddbdddddbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbdddddbbbbddddddbbbbbbbbbbbddddddbbbddddddddddbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbdddddddddddbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbdddddbbbbbbddddddbbbbbbbbbddddddbbbbbbdddddddddddbbbbbbbbbbbdddddddbbbbbbbbbbbbbbdddddddddddbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbdddddbbbbbbbbddddddbdddddbddddddbbbbbbbbbbdddddddddddbbbbbbddddddddbbbbbbbbbbbbbbbbbddddddddddbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbdddddbbbbbbbbbbbdddddddddddddddddbbbbbbbbbbbbbddddddddddddddddddddbbbbbbbbbbbbbbbbbbbbbbbbbddddddddbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddbbbbbdddddbbbbbbbbbbbbbdddddddddddddddddbbbbbbbbbbbbbbbddddddddddddddddbbbbbbbbbbbbbbbbbbbbbbbbbdddddddddddbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddbbbbdddddbbbbbbbbbbbbbbddddddbdddddbdddddbbbbbbbbbbbbbbbbbdddddddddddddddbbbbbbbbbbbbbbbbbbbbbbdddddddddddddddddbbbbbbddddd
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbddddbbdddddbbbbbbbbbbbbbbbddddbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbdddddbbbddddddddddddddddddddd
+bbbdddddbbbbbbbbbbbbbbbbbbbbbddddbdddddbddddbbbbbbbbbbbbbbbbddddbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbddddddbbbbbbbdddddddddddddddddd
+dddddddddddddbbbbbbbbbbbbbbbdddddbbddddddddbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddddbbbbbbbbbbbbbddddddbbbbbbbbbbbbbdddddddddddbb
+ddddddddddddddbbbbbbbbbbbdddddddbbbbdddddbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddddddddbbbbddddddddbbbbbbbbbbbbbbbbbbbbbbbbbbb
+dddddbdddddddddbbbbbbddddddddddbbbbbdddddbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbbbbbbddddddddddddddddddddddbbbbbbbbbbbbbbbbbbbbddddddddd
+bbbbbbbbbbbddddbbbddddddddddddbbbbbbbddddbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbddddddddbbbbbbbbbbbbbbbbbbbbbbdddddddddddddddddddddddbbbbbbbbbbbbbbbbbbbbdddddddddd
+bbbbbbbbbbbbdddddddddddddddbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbdddddddddddddbbbbddddddddbbbbbbbbbbbbbbbbbbbbbbddddddddddd
+bbbbbbbbbbbbddddddddddddbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbdddddddddddddddddddddddddddddddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbb
+bbbbbbbbbbbbddddddddbddddbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbdddddddddddddddddddddddddddbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbdddddddddddddddddddddddddddbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddddbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbdddbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbdddddbbbbbddddbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddddddbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbdddbbbddddddddbbbbdddddbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbdddddddddbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbddddddddddddddddbbdddddbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbdddddddddddbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbddddddddddddddddddddddbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbddddddddddbbddddbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbdddddddddbbbbdddddddddbbbbbbbbbbbbbbbbbdddddddddbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbdddddddddddbbbbddddbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbdddddbbbbbbbbbbbdddddddddbbbbbbbbbbbbbbddddddddddddbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbddddddddddddbbbbbbbddddbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbddddbbbbbbbbbbbbbbddddddddbbbbbbbbbbbbdddddbbddddddddbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbddddddddddbbbbbbbbbbbddddbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbddddbbbbbbbbbbbbbbbbddddddbbbbbbbbbbddddddbbbbbddddddddbbbbbbbbbbbbbbddddddddddbbbbbbbddddddddbbbbbbbbbbbbbbbdddbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbdddddbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbdddddddbbbbbbbbddddddddbbbbbbbbbbbdddddddddddddbbbbddddddbbbbbbbbbbbbbbbbbddddbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbdddddbbbbbbbbbbbbbbbbbbbbdddddbbbbbdddddddbbbbbbbbbbbdddddddbbbbbbbbbbddddbbddddddddddddddddddddbbbbbbbbbbbbbbddddbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddddddbbbbbbbbbbbbbbbbbbbbdddddddddddddddbbbbbbbbbbbbbbbdddddbbbbbbbbbddddbbbbbbdddddddddddddddddddbbbbbbbbbbbbddddbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbbbbbbbbddddddddddddbbbbbbbbbbbbbbbbbbbddddbbbbbbbdddddbbbbbbbbdddddddddbdddddddbbbbbbbbbbbddddbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbbbbbbbbbbbbbbbbbbbddddddddddbbbbbbbbbbbbbbbbbbbbddddbbbbbbdddddbbbbbbbbbbbbddddbbbbbbddddddbbbbbbbbbddddbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbbddddbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbddddddbbbbbbbbbbbbbbbbbbbbbbbbbbddddddbbbbbbddddbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbddddddddddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbddddbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbdddddbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbddddbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddddddbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddddbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddddbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbbbbbbbbddddbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbdddbbbbbbbbbbbbbbbbbb
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><next><block type="variables_set" id="l:.GEDB3S}E+[zUlib5Z"><field name="VAR" id="m8Bi]dzD(tl|i_.?qQgi">mySprite2</field><value name="VALUE"><shadow type="math_number" id="#LhQG*6oIgSPk*2O.#Sd"><field name="NUM">0</field></shadow><block type="spritescreate" id="WRfN5[[gb0nZ7mkw0pd0"><value name="img"><shadow type="screen_image_picker" id="8;8^~}P,Cad[MLXa/YCh"><field name="img">img`
+........................
+........................
+........................
+........................
+..........ffff..........
+........ff1111ff........
+.......fb111111bf.......
+.......f11111111f.......
+......fd11111111df......
+......fd11111111df......
+......fddd1111dddf......
+......fbdbfddfbdbf......
+......fcdcf11fcdcf......
+.......fb111111bf.......
+......fffcdb1bdffff.....
+....fc111cbfbfc111cf....
+....f1b1b1ffff1b1b1f....
+....fbfbffffffbfbfbf....
+.........ffffff.........
+...........fff..........
+........................
+........................
+........................
+........................
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="Xg(x([=KQ*J:@5#2GiI="><field name="MEMBER">Enemy</field></shadow></value></block></value><next><block type="variables_set" id="n}g5|Ca0DT7jrbCaMth["><field name="VAR" id="jk-e[opK`6e_RvAuSvY`">mySprite3</field><value name="VALUE"><shadow type="math_number" id="j~=[BQqNFGzX1sgc:tZu"><field name="NUM">0</field></shadow><block type="spritescreate" id="S]R5dU^eY-;:7F`w3-[C"><value name="img"><shadow type="screen_image_picker" id="1(h*/uSZK561~^lsXznj"><field name="img">img`
+. . f f f . . . . . . . . f f f 
+. f f c c . . . . . . f c b b c 
+f f c c . . . . . . f c b b c . 
+f c f c . . . . . . f b c c c . 
+f f f c c . c c . f c b b c c . 
+f f c 3 c c 3 c c f b c b b c . 
+f f b 3 b c 3 b c f b c c b c . 
+. c b b b b b b c b b c c c . . 
+. c 2 b b b 2 b b c c c c . . . 
+c b b b b b b b b b c c . . . . 
+c b c b b b c b b b b f . . . . 
+f b 1 f f f 1 b b b b f c . . . 
+f b b b b b b b b b b f c c . . 
+. f b b b b b b b b c f . . . . 
+. . f b b b b b b c f . . . . . 
+. . . f f f f f f f . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="9LeW)G1tXpB--e+l=R*U"><field name="MEMBER">Enemy</field></shadow></value></block></value><next><block type="spritesetpos" id="ueQiz9D+5V[awUxy$[pJ"><value name="sprite"><block type="variables_get" id="iZ,/)R}4HWaTG1f)rZNQ"><field name="VAR" id="8799AD{_tf(dc]Xt(bm|">mySprite</field></block></value><value name="x"><shadow type="positionPicker" id="#6yI10$A,FzRGX;~Y-3v"><field name="index">18</field></shadow></value><value name="y"><shadow type="positionPicker" id="A%[*FWjfXIEiOKECPghS"><field name="index">90</field></shadow></value><next><block type="spritesetpos" id="_lx6wTQ;q`AE2=@MlVRb"><value name="sprite"><block type="variables_get" id="z;EwsrM_;:HknwYrYVQK"><field name="VAR" id="m8Bi]dzD(tl|i_.?qQgi">mySprite2</field></block></value><value name="x"><shadow type="positionPicker" id="$U?Ap@-5CokP4jDrn!H@"><field name="index">112</field></shadow></value><value name="y"><shadow type="positionPicker" id="2P^9H{z[X]uj{O:`R8jp"><field name="index">89</field></shadow></value><next><block type="spritesetpos" id="45)T1Ps5,;c7g~84!|ci"><value name="sprite"><block type="variables_get" id="zsq2`)C|MVDtV.8q?bmw"><field name="VAR" id="jk-e[opK`6e_RvAuSvY`">mySprite3</field></block></value><value name="x"><shadow type="positionPicker" id="b9s?1|zh4KF[+9i#tRgs"><field name="index">136</field></shadow></value><value name="y"><shadow type="positionPicker" id=";AvNw32cS}qoA7[g+cE!"><field name="index">90</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="forever" id="f0DzG-8:`FHUa2/n5L_8" x="7" y="623"><statement name="HANDLER"><block type="spriteFollowOtherSprite" id="sn5KBq~[6#h;74}#=HgZ"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="!^rY)?ffaxjB{HiK)L12"><field name="VAR" id="m8Bi]dzD(tl|i_.?qQgi">mySprite2</field></block></value><value name="target"><block type="variables_get" id="[HsvK6D0R{TWSD%U=0zn"><field name="VAR" id="8799AD{_tf(dc]Xt(bm|">mySprite</field></block></value><value name="speed"><shadow type="math_number" id="YHPzAsc;^liz+MLh#i3l"><field name="NUM">50</field></shadow></value><next><block type="spriteFollowOtherSprite" id="e3oy6r-16=M~s6:MJ*+="><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="m30~y_9=#H2EJImduxCq"><field name="VAR" id="jk-e[opK`6e_RvAuSvY`">mySprite3</field></block></value><value name="target"><block type="variables_get" id="P^F[_r(M2xa4T)L}aMR["><field name="VAR" id="8799AD{_tf(dc]Xt(bm|">mySprite</field></block></value><value name="speed"><shadow type="math_number" id="HA`n*0G%q-r,:W7a$soS"><field name="NUM">65</field></shadow></value><next><block type="music_playable_play" id="n.?4Q(}kbi7n!?Kp%7^g"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_song_field_editor" id="HVn2i0YTTJ,J%dA+Yx]@"><field name="song">hex`00780004080200`</field><data>{"commentRefs":[],"fieldData":{"song":null}}</data></shadow><block type="music_song_field_editor" id="fC66T3Ke~Mh|RhM]RD2Y"><field name="song">hex`0078000408020100001c00010a006400f4016400000400000000000000000000000000050000044f000000040002192404000800012a08000c00021924100014000319202a14001800012718001c00021920200024000319202a28002c0001192c003000012430003400011934003800012738003c000119`</field><data>{"commentRefs":[],"fieldData":{"song":null}}</data></block></value></block></next></block></next></block></statement></block><block type="forever" id=";t7+kQ)rA)8[#J`bP^UP" x="177" y="861"><statement name="HANDLER"><block type="controls_repeat_ext" id="7A4VQxSS{Fn?4yTA[8E{"><value name="TIMES"><shadow type="math_whole_number" id="utAF8u%8u]S02e;I_vc,"><field name="NUM">1</field></shadow></value><statement name="DO"><block type="device_pause" id="I)*fe3x1znP=O`X-Ob5)"><value name="pause"><shadow type="timePicker" id="^BdW2cYMK%W7I6/GpbW0"><field name="ms">60000</field></shadow></value><next><block type="variables_set" id="y*5_aIH:Io5wZ%TaP7,_"><field name="VAR" id="eXo2[S:/~kuD*pytz0W-">mySprite5</field><value name="VALUE"><shadow type="math_number" id="R8~_q@?{p`u59F;a6:pW"><field name="NUM">0</field></shadow><block type="spritescreate" id="Y(m{6ibf1WrPM7#d3W#R"><value name="img"><shadow type="screen_image_picker" id="GD0g0teGw}8=DMVBn}4a"><field name="img">img`
+........................
+........................
+........................
+........................
+..........ffff..........
+........ff7777ff........
+.......f77777777f.......
+.......f77777777f.......
+......f7777777777f......
+......f7777777777f......
+......f7777777777f......
+......f77ff77ff77f......
+......f77ff77ff77f......
+.......f77777777f.......
+......fff777777ffff.....
+....f777777f7f77777f....
+....f77777ffff77777f....
+....f7f7ffffff7f7f7f....
+.........ffffff.........
+...........fff..........
+........................
+........................
+........................
+........................
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="|x(b9Pbi,bx849kY3hcm"><field name="MEMBER">Enemy</field></shadow></value></block></value><next><block type="spriteFollowOtherSprite" id="?)Su4@ON--wY:LDlbHX@"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="{MO48~bm)PV*9rC7EE?z"><field name="VAR" id="eXo2[S:/~kuD*pytz0W-">mySprite5</field></block></value><value name="target"><block type="variables_get" id="pBNP]~T3P`5?uK}(4Xwk"><field name="VAR" id="8799AD{_tf(dc]Xt(bm|">mySprite</field></block></value><value name="speed"><shadow type="math_number" id="JL;/.V=e}:}lX^`S1[o9"><field name="NUM">85</field></shadow></value></block></next></block></next></block></statement></block></statement></block><block type="forever" id="3,_/8$;^8VDNH2h=uBPC" x="-3" y="881"><statement name="HANDLER"><block type="device_pause" id="^bSR/0O6P)|kT$cUA9XP"><value name="pause"><shadow type="timePicker" id="Qq`3X}q]aD(,]K$S881;"><field name="ms">30000</field></shadow></value><next><block type="variables_set" id="Tr/.=7Wjz|`{gV`i/G/^"><field name="VAR" id="$6wvH_2b5@%7fam/!-}h">mySprite4</field><value name="VALUE"><shadow type="math_number" id="5Pt`?SEJ-j$BMN7w`p9."><field name="NUM">0</field></shadow><block type="spritescreate" id="dxcvUtTlA]r}=y#C#A[M"><value name="img"><shadow type="screen_image_picker" id="oX13wbE,xK{]^ukwMZ@/"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . f f f f f . . . . . . . . 
+. . f 1 1 1 1 f f f . . . . . . 
+. f 1 1 1 1 1 1 1 f f . . . . . 
+. f 1 1 1 1 1 1 1 1 f . . . . . 
+. f 1 f 1 1 f 1 1 1 f f . . . . 
+f 1 1 f 1 1 f 1 1 1 1 f . . . . 
+f 1 3 3 1 1 3 3 1 1 1 f . . . . 
+f 1 1 1 1 1 f 1 1 1 1 f . . . . 
+f 1 1 f f f 1 1 1 1 1 f . . . . 
+. f 1 1 1 1 1 1 1 1 1 f . . . . 
+. . f 1 1 1 1 1 1 1 1 1 f . . . 
+. . . f f f f f f f f f f f . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="},^vt^WKCAoL%wgb1F0t"><field name="MEMBER">Enemy</field></shadow></value></block></value><next><block type="spriteFollowOtherSprite" id="1$tDvHyFuqnM_M;~`IUS"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="1" _input_init="true"></mutation><value name="sprite"><block type="variables_get" id="LfuG,C-nv~1!g(A|-MOU"><field name="VAR" id="$6wvH_2b5@%7fam/!-}h">mySprite4</field></block></value><value name="target"><block type="variables_get" id="Z32ZUwrbq%UCqklG-(M6"><field name="VAR" id="8799AD{_tf(dc]Xt(bm|">mySprite</field></block></value><value name="speed"><shadow type="math_number" id="-aEu9LnL0rKcsxxl[N7c"><field name="NUM">75</field></shadow></value></block></next></block></next></block></statement></block><block type="spritesoverlap" id="Q6F;;,wvqhA603FOC+q#" x="-32" y="1251"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="x{.fEVgXbXYr!%T517MZ" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id="`l,h26VFcG^Cczu5}C*;"><field name="MEMBER">Enemy</field></shadow></value><value name="HANDLER_DRAG_PARAM_otherSprite"><block type="argument_reporter_custom" id="kGxE6(PSu%#7epd/;}{d" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">otherSprite</field></block></value><value name="otherKind"><shadow type="spritekind" id=":Frky|7j(SB[=C+:{r)0"><field name="MEMBER">Player</field></shadow></value><statement name="HANDLER"><block type="spritedestroy2" id="z%nXTLL89voOM3ur;JuY"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="2" _input_init="true"></mutation><field name="effect">effects.disintegrate</field><value name="sprite"><block type="variables_get" id="#oLVnpp745Fj,O{Gh;Zz"><field name="VAR" id="8799AD{_tf(dc]Xt(bm|">mySprite</field></block></value><value name="duration"><shadow type="timePicker" id="6B;/NDu#Y~}+KXvanqa%"><field name="ms">1000</field></shadow></value><next><block type="device_pause" id="!H]m0Xz)yL1n?h23iK?3"><value name="pause"><shadow type="timePicker" id="eOD3+wJm}af;Wy|OleZI"><field name="ms">1000</field></shadow></value><next><block type="gameOver2" id="D^@N4F5plN*O32mFcU=R"><value name="win"><shadow type="toggleWinLose" id="R.bc(H$OJ28%i]4ev6?U"><field name="win">false</field></shadow></value></block></next></block></next></block></statement></block><block type="gamecountdownevent" id="@r|qada)#B!#!v4J25xn" x="-35" y="1515"><statement name="HANDLER"><block type="gameSplash" id="s|/LpA9J`+9nhNBO6-;r"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="title"><shadow type="text" id="TDWX$E/iJ:|)_y#]L1I`"><field name="TEXT">Hai Vinto!!!</field></shadow></value><value name="subtitle"><shadow type="text" id="tqGxZV0dnp#l,[fqGfh9"><field name="TEXT"></field></shadow></value></block></statement></block></xml>
